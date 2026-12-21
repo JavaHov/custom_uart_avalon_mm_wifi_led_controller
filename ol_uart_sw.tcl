@@ -1,0 +1,19 @@
+create_driver ol_uart_driver
+set_sw_property hw_class_name ol_uart
+set_sw_property version 25.1
+set_sw_property min_compatible_hw_version 1.0
+set_sw_property auto_initialize true
+add_sw_property supported_bsp_type HAL
+
+add_sw_property c_source src/altera_avalon_uart_ioctl.c
+add_sw_property c_source src/altera_avalon_uart_read.c
+add_sw_property c_source src/altera_avalon_uart_write.c
+add_sw_property c_source src/altera_avalon_uart_fd.c
+add_sw_property c_source src/altera_avalon_uart_init.c
+
+add_sw_property include_source inc/ol_uart.h
+add_sw_property include_source inc/altera_avalon_uart.h
+add_sw_property include_source inc/altera_avalon_uart_fd.h
+add_sw_property include_source inc/altera_avalon_uart_regs.h
+
+add_sw_property supported_interrupt_apis ""

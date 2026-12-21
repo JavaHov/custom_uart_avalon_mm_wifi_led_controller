@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DE10-Lite Wi-Fi LED Controller</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="board">
+    <h1>Altera DE10-Lite LEDR[9:0] Control</h1>
+    <p id="status">Ready — Connected to ESP Module</p>
+
+    <!-- Row of 10 LEDs (LEDR9 on left to LEDR0 on right, matching DE10-Lite layout) -->
+    <div class="row" id="led-row"></div>
+
+    <!-- Row of 10 Toggle Buttons underneath -->
+    <div class="row" id="button-row"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

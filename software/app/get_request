@@ -1,0 +1,20 @@
++IPD,0,295:GET /led?id=3&state=1 HTTP/1.1\r\n
+Host: 192.168.4.1\r\n
+Connection: keep-alive\r\n
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36\r\n
+Accept: */*\r\n
+Origin: http://127.0.0.1:5500\r\n
+Referer: http://127.0.0.1:5500/\r\n
+Accept-Encoding: gzip, deflate\r\n
+Accept-Language: en-US,en;q=0.9\r\n
+\r\n
+
+
+if(state == 1)    0b0100110100 and id == (3) 1U << 3 -> 0b000000000 << 3 -> 		0b0000000100
+		{																	(OR) |  0b0100110100
+			led_state |= (1U << id);										 ->		0b0100110100
+		}																	
+		else																	~	0b1111111011
+		{																	& 		0b0100110100
+			led_state &= ~(1U << id);			<< then ~ then &					0b0100110000
+		}

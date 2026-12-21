@@ -1,0 +1,62 @@
+# --- Intel Quartus Prime Generated Files ---
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.jdi
+*.sof
+*.pof
+*.rbf
+*.ttf
+*.qws
+*.bak
+*.eqn
+*.fld
+*.jam
+*.jbc
+*.qar
+*.qarlog
+
+# Note: Keep .qpf (Project File), .qsf (Settings File), and .qsys (Platform Designer) 
+# so others can actually open and rebuild your hardware design!
+
+# --- RiscFree / Eclipse / C-C++ Build Artifacts ---
+Debug/
+Release/
+.metadata/
+.settings/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.lst
+*.objdump
+
+# --- OS & Editor Junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+# --- Platform Designer (Qsys) Generated Synthesis/Submodules ---
+**/synthesis/
+**/submodules/
+*.sopcinfo
+*.cmp
+*.qip
+*.sip
+*.spd
+
+# --- Nios V / RiscFree Generated BSP & Build Folders ---
+**/bsp/*
+**/*_bsp/*
+**/build/
+!**/bsp/settings.bsp
+!**/*_bsp/settings.bsp
